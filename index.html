@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>069李欢</title>
+    <style>
+        *{
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #d3defa;
+        }
+        .shell{
+            position: fixed;
+            width: 280px;
+            height: 300px;
+            border-radius: 30px;
+            background-color: #8a98c9;
+            box-shadow: 14px 14px 14px rgb(5, 79, 125);
+        }
+        .buttons{
+            margin: 60px 0;
+            color: #fff;
+        }
+        .li{
+            letter-spacing: 2px;
+            font: 300 17px;
+            padding: 16px 52px;
+            transition: 2s;
+        }
+        .li::after{
+            content:"";
+            position: absolute;
+            left:20px;
+            margin-top: -22px;
+            display: block;
+            width: 20px;
+            height: 20px;
+            background-color: #fff;
+            border-radius: 50%;
+        }
+        .buttons>li:hover{
+            background-color: #beb5df;
+        }
+        .li ul{
+            width: 0;
+            height: 180px;
+            border-radius: 20px;
+            padding: 60px 0;
+            position: absolute;
+            top: 0;
+            right: 0;
+            overflow: hidden;
+            background-color:#59699b ;
+            transition: 0.3s;
+        }
+        .li ul li{
+            padding: 16px 24px;
+            transition: 0.3s;
+        }
+        .li:hover ul{
+            width: 228px;
+        }
+        .li ul li:hover{
+            background-color:#828eb9 ;
+        }
+    </style>
+</head>
+<body>  
+    <div class="shell">
+        <ul class="buttons">
+            <li class="li">
+                补气血
+                <ul>
+                    <li>黄芪红枣茶</li>
+                    <li>玫瑰陈皮茶</li>
+                    <li>山药莲子茶</li>
+                </ul>
+            </li>
+
+            <li class="li">
+                祛湿气
+                <ul>
+                    <li>姜丝丁香茶</li>
+                    <li>山药茯苓茶</li>
+                    <li>山楂荷花茶</li>
+                </ul>
+            </li>
+            
+            <li class="li">
+                健脾胃
+                <ul>
+                    <li>党参枸杞茶</li>
+                    <li>山楂麦芽茶</li>
+                    <li>麦冬芡实茶</li>
+                </ul>
+            </li>
+
+            <li class="li">
+                降肝火
+                <ul>
+                    <li>贡菊桑葚茶</li>
+                    <li>甘草枸杞茶</li>
+                    <li>桂花决明子茶</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
